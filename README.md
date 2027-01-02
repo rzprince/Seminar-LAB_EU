@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/eastern-university-logo.png" alt="Eastern University" width="420">
+</p>
+
 # 🎓 Seminar Lab — Eastern University
 
 > **Course:** Seminar (06883200)  
