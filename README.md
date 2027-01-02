@@ -1,47 +1,68 @@
-# Seminar Paper Review: AI Agent Behavioral Science
+# 🎓 Seminar Lab — Eastern University
 
-A seminar paper review and formal presentation prepared for the Seminar course at Eastern University.
+> **Course:** Seminar (06883200)  
+> **Student:** Rezwan Hossain Prince (241400067)  
+> **Instructor:** Momtaj Hossain Mow  
+> **Department:** Computer Science & Engineering, Eastern University
 
-## Presenter
+This repository contains all lab tasks, presentations, and submissions for the **Seminar** course at Eastern University. Each task is organized with proper documentation and source materials.
 
-| Field | Detail |
-|---|---|
-| Name | Rezwan Hossain Prince |
-| Student ID | 241400067 |
-| Department | Computer Science and Engineering |
-| University | Eastern University, Dhaka, Bangladesh |
-| Course | 06883200 Seminar |
-| Course Instructor | Momtaj Hossain Mow |
+---
 
-## Selected Paper
+## 📋 Lab Tasks Overview
 
-**AI Agent Behavioral Science** by Chen et al., published in *Humanities and Social Sciences Communications* in 2026, volume 13, article 1011.
+| # | Task | Topic | Status |
+|---|------|-------|--------|
+| 01 | Lab Task 01 | Introduction to Research Methodology | ✅ Completed |
+| 02 | Lab Task 02 | Literature Review Techniques | ✅ Completed |
+| 03 | Lab Task 03 | Research Paper Analysis | ✅ Completed |
+| 04 | Lab Task 04 | Presentation Skills & Academic Writing | ✅ Completed |
+| 05 | Lab Task 05 | Final Presentation Preparation | ✅ Completed |
 
-DOI: [10.1057/s41599-026-07316-7](https://doi.org/10.1057/s41599-026-07316-7)
+---
 
-The paper argues that AI agents should be studied through their observable behavior in context, not only through the internal model. It brings together findings on individual agent behavior, multi agent interaction, and human agent interaction, and proposes a behavioral framework built on cognition, affection, and conation, shaped by cultural and institutional constraints and behavioral feedback.
+## 🏆 Final Lab Test
 
-## Overleaf Report
+| Item | Detail |
+|------|--------|
+| **Date** | 27 June 2026 |
+| **Topic** | AI Agent Behavioral Science |
+| **Paper** | Chen et al. (2026), *Humanities and Social Sciences Communications* |
+| **DOI** | [10.1057/s41599-026-07316-7](https://doi.org/10.1057/s41599-026-07316-7) |
+| **Slides** | 14 slides |
+| **Talk Track** | 9-minute speaker script included |
 
-The final summary review paper report was written in Overleaf:
+---
 
-**Overleaf project:** https://www.overleaf.com/project/6b38c6952a71503dacbb8862
+## 📄 Seminar Paper Review and Presentation
 
-This link is for the summary review paper report only. The report is 6 pages in total, with a cover page, a contents page, and a 4 page IEEE style body covering the abstract, introduction, literature review, methodology, results and discussion, conclusion, acknowledgment, and references, with summary tables and framework diagrams.
+The summary review paper report was prepared in Overleaf. The Overleaf project link — https://www.overleaf.com/project/6b38c6952a71503dacbb8862 — is for the summary review paper report.
 
-## Files in This Repository
+| File | Description |
+|------|-------------|
+| `241400067_Seminar_Paper_Review.pdf` | Final summary review paper report |
+| `AI_Agent_Behavioral_Science_Seminar_Presentation_241400067.pptx` | Formal seminar presentation |
 
-| File | What it is |
-|---|---|
-| `README.md` | This file. Project overview, selected paper details, Overleaf link, and file guide. |
-| `AI_Agent_Behavioral_Science_Seminar_Presentation_241400067.pptx` | The formal seminar presentation. 17 slides in total, covering the problem, main idea, background, framework, findings at three levels, methodology, responsible AI, limitations, future directions, conclusion, and references, with diagrams and AI agent visuals. |
-| `Seminar_Presentation_Talk_Track.txt` | Slide by slide talk track for presenting the deck formally as a solo presenter, including how to answer a summary question and likely viva questions. |
-| `241400067_Paper_Review_Summary_Local_Draft.pdf` | An earlier local draft of the paper review summary. The final submitted report is the Overleaf version linked above, which may differ from this draft. |
+---
 
-## Presentation Summary
+## 📁 Lab Task Submissions
 
-The presentation explains why agent behavior emerges from interaction with other agents, humans, culture, and institutions, and why benchmarks alone cannot capture it. It walks through the paper framework, the evidence at the individual, multi agent, and human agent levels, the Fogg Behavior Model adaptation for shaping agent behavior, responsible AI viewed as behavioral properties, and the future directions proposed by the authors.
+Each lab task folder contains:
+- 📄 Task documentation / report
+- 📊 Presentation slides (where applicable)
+- 🔗 Reference materials and sources
 
-## Note
+---
 
-This repository contains academic coursework prepared for the Seminar course. The selected paper and all cited studies belong to their respective authors and publishers.
+## 📚 About the Seminar Course
+
+The Seminar course (06883200) at Eastern University focuses on developing research skills, academic presentation abilities, and critical analysis of scholarly papers. Students present and discuss recent research papers in computer science and related fields.
+
+---
+
+## 👤 Author
+
+**Rezwan Hossain Prince**  
+Student ID: 241400067  
+Department of Computer Science & Engineering  
+Eastern University, Dhaka, Bangladesh
