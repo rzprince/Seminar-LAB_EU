@@ -1,43 +1,47 @@
-<p align=center>
-<img src=images/eastern-university-logo.png alt=Eastern University width=340>
-</p>
+# Seminar Paper Review: AI Agent Behavioral Science
 
-<h1 align=center>Seminar LAB EU</h1>
+A seminar paper review and formal presentation prepared for the Seminar course at Eastern University.
 
-<p align=center>Official study repository for my Seminar course at Eastern University, Dhaka. Course completed.</p>
-
-## Course
+## Presenter
 
 | Field | Detail |
 |---|---|
-| Course Code | 06883200 |
-| Course Title | Seminar |
-| Instructor | Momtaj Hossain Mow, Lecturer |
-| University | Eastern University, Dhaka |
-| Status | Completed |
+| Name | Rezwan Hossain Prince |
+| Student ID | 241400067 |
+| Department | Computer Science and Engineering |
+| University | Eastern University, Dhaka, Bangladesh |
+| Course | 06883200 Seminar |
+| Course Instructor | Momtaj Hossain Mow |
 
-## Final Lab Test
+## Selected Paper
 
-The last and main assessment of this course was the Seminar Final Lab Test, completed in Overleaf with main.tex and reference.bib.
+**AI Agent Behavioral Science** by Chen et al., published in *Humanities and Social Sciences Communications* in 2026, volume 13, article 1011.
 
-| Item | Detail |
+DOI: [10.1057/s41599-026-07316-7](https://doi.org/10.1057/s41599-026-07316-7)
+
+The paper argues that AI agents should be studied through their observable behavior in context, not only through the internal model. It brings together findings on individual agent behavior, multi agent interaction, and human agent interaction, and proposes a behavioral framework built on cognition, affection, and conation, shaped by cultural and institutional constraints and behavioral feedback.
+
+## Overleaf Report
+
+The final summary review paper report was written in Overleaf:
+
+**Overleaf project:** https://www.overleaf.com/project/6b38c6952a71503dacbb8862
+
+This link is for the summary review paper report only. The report is 6 pages in total, with a cover page, a contents page, and a 4 page IEEE style body covering the abstract, introduction, literature review, methodology, results and discussion, conclusion, acknowledgment, and references, with summary tables and framework diagrams.
+
+## Files in This Repository
+
+| File | What it is |
 |---|---|
-| Question | Seminar_Lab_Test_Question.pdf |
-| Submitted PDF | LAB_TEST_241400067_Seminar.pdf |
-| Overleaf Project | https://www.overleaf.com/project/6b34b4b073ad676e77b06587/share#4314063f66d8fa0aeb2afff1e8e1eca037b599105a2eba7a |
+| `README.md` | This file. Project overview, selected paper details, Overleaf link, and file guide. |
+| `AI_Agent_Behavioral_Science_Seminar_Presentation_241400067.pptx` | The formal seminar presentation. 17 slides in total, covering the problem, main idea, background, framework, findings at three levels, methodology, responsible AI, limitations, future directions, conclusion, and references, with diagrams and AI agent visuals. |
+| `Seminar_Presentation_Talk_Track.txt` | Slide by slide talk track for presenting the deck formally as a solo presenter, including how to answer a summary question and likely viva questions. |
+| `241400067_Paper_Review_Summary_Local_Draft.pdf` | An earlier local draft of the paper review summary. The final submitted report is the Overleaf version linked above, which may differ from this draft. |
 
-## Lab Task Submissions
+## Presentation Summary
 
-| File | Description |
-|---|---|
-| Lab02_241400067_Rezwan_Hossain_Prince.docx | Seminar Lab 02 submission |
-| Lab04_241400067_Rezwan_Hossain_Prince.pdf | Seminar Lab 04 submission |
-| Lab04_Summary_Table_241400067.docx | Lab 04 summary table |
+The presentation explains why agent behavior emerges from interaction with other agents, humans, culture, and institutions, and why benchmarks alone cannot capture it. It walks through the paper framework, the evidence at the individual, multi agent, and human agent levels, the Fogg Behavior Model adaptation for shaping agent behavior, responsible AI viewed as behavioral properties, and the future directions proposed by the authors.
 
-## About This Repository
+## Note
 
-This repository contains my Seminar course lab task submissions and the final lab test, including LaTeX and Overleaf practice, document formatting, tables and figures, citations and bibliography work, and research paper summary work.
-
-## Student
-
-Rezwan Hossain Prince, ID 241400067, BSc in CSE, Eastern University.
+This repository contains academic coursework prepared for the Seminar course. The selected paper and all cited studies belong to their respective authors and publishers.
